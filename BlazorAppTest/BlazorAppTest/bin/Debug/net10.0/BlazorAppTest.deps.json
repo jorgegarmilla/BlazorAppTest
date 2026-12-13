@@ -1,0 +1,97 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BlazorAppTest/1.0.0": {
+        "dependencies": {
+          "BlazorAppTest.Client": "1.0.0",
+          "Microsoft.AspNetCore.Components.WebAssembly.Server": "10.0.16"
+        },
+        "runtime": {
+          "BlazorAppTest.dll": {}
+        }
+      },
+      "Microsoft.AspNetCore.Components.WebAssembly/10.0.16": {
+        "dependencies": {
+          "Microsoft.JSInterop.WebAssembly": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.AspNetCore.Components.WebAssembly.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
+            "localPath": "Microsoft.AspNetCore.Components.WebAssembly.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.WebAssembly.Server/10.0.16": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.WebAssembly": "10.0.16"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.AspNetCore.Components.WebAssembly.Server.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
+            "localPath": "Microsoft.AspNetCore.Components.WebAssembly.Server.dll"
+          }
+        }
+      },
+      "Microsoft.JSInterop.WebAssembly/10.0.16": {
+        "runtime": {
+          "lib/net10.0/Microsoft.JSInterop.WebAssembly.dll": {
+            "assemblyVersion": "10.0.16.0",
+            "fileVersion": "10.0.1626.57010",
+            "localPath": "Microsoft.JSInterop.WebAssembly.dll"
+          }
+        }
+      },
+      "BlazorAppTest.Client/1.0.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.WebAssembly": "10.0.16"
+        },
+        "runtime": {
+          "BlazorAppTest.Client.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BlazorAppTest/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.AspNetCore.Components.WebAssembly/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2SnvLKQBKbFTwkA4vSqlVhrpeFkn9JnrHG7JSQ6o8hGgYtC74rXGaMn/YRM4cTRj217fON6lvX83GuPIUjhwsQ==",
+      "path": "microsoft.aspnetcore.components.webassembly/10.0.16",
+      "hashPath": "microsoft.aspnetcore.components.webassembly.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.WebAssembly.Server/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9I2pVTXYUAPthZwxReFFaV5i8h+vRmvVjeQ1J1FUeeIE40yIVrwA0vm2GaALuAeOobJe42kKlet5TBTIBzHJWQ==",
+      "path": "microsoft.aspnetcore.components.webassembly.server/10.0.16",
+      "hashPath": "microsoft.aspnetcore.components.webassembly.server.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.JSInterop.WebAssembly/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xrW59tFACPK/yNflE/daEoj9wY8cDj+uLhMETkfgn4I48THLY5KPNfQ03WIjt1xlOn3dsKhoCFbVWSHcVYK+Hg==",
+      "path": "microsoft.jsinterop.webassembly/10.0.16",
+      "hashPath": "microsoft.jsinterop.webassembly.10.0.16.nupkg.sha512"
+    },
+    "BlazorAppTest.Client/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

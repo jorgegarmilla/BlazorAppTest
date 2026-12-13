@@ -1,0 +1,4 @@
+C:\Users\jorge\Desktop\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\jorge\Desktop\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\jorge\Desktop\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\obj\Debug\net10.0\staticwebassets.build.json
+C:\jorge.garmilla\Proyectos GitHub\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\obj\Debug\net10.0\staticwebassets.build.json

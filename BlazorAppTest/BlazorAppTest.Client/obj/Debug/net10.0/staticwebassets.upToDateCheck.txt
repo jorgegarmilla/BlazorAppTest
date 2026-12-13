@@ -1,0 +1,6 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+Layout\ReconnectModal.razor.js
+C:\jorge.garmilla\Proyectos GitHub\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\wwwroot\appsettings.Development.json
+C:\jorge.garmilla\Proyectos GitHub\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\wwwroot\appsettings.json
+C:\jorge.garmilla\Proyectos GitHub\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\Layout\ReconnectModal.razor.js

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "9HmS1j97CSw=",
+  "success": true,
+  "projectFilePath": "C:\\jorge.garmilla\\Proyectos GitHub\\BlazorAppTest\\BlazorAppTest\\BlazorAppTest\\BlazorAppTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jorge\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.16\\microsoft.aspnetcore.app.internal.assets.10.0.16.nupkg.sha512",
+    "C:\\Users\\jorge\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly\\10.0.16\\microsoft.aspnetcore.components.webassembly.10.0.16.nupkg.sha512",
+    "C:\\Users\\jorge\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.server\\10.0.16\\microsoft.aspnetcore.components.webassembly.server.10.0.16.nupkg.sha512",
+    "C:\\Users\\jorge\\.nuget\\packages\\microsoft.jsinterop.webassembly\\10.0.16\\microsoft.jsinterop.webassembly.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,3 @@
+C:\Users\jorge\Desktop\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\wwwroot\appsettings.Development.json
+C:\Users\jorge\Desktop\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\wwwroot\appsettings.json
+C:\Users\jorge\Desktop\BlazorAppTest\BlazorAppTest\BlazorAppTest.Client\Layout\ReconnectModal.razor.js
