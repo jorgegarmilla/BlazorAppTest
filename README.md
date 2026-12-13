@@ -1,1 +1,1 @@
-# BlazorAppTest
+# BlazorApp
